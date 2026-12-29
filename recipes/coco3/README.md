@@ -37,6 +37,7 @@ From the repository root, ensure:
 
 - [`floppy/`](floppy/) builds CoCo 3 Level 2 double-sided floppy disk images
 - [`dw/`](dw/) builds a CoCo 3 DriveWire-oriented disk image
+- [`sdc/`](sdc/) builds a 128 MiB CoCo SDC image; `RTC=mister` targets the MiSTer CoCo3 core and `MULTIVUE=1` adds Multi-Vue
 - [`dw_bitbanger_rfm/`](dw_bitbanger_rfm/) boots an RFM-only system through the CoCo serial port
 - [`dw_becker_rfm/`](dw_becker_rfm/) boots the same host-file layout through the Becker TCP port
 - [`games/`](games/README.md) builds and tests selected games with `GAME=...`
